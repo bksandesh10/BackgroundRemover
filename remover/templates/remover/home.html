@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Remover</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin: 50px; }
+        .upload-box { border: 2px dashed #888; padding: 20px; display: inline-block; }
+        input[type=file] { margin: 10px; }
+        button { padding: 10px 20px; background: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Upload Image to Remove Background</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="upload-box">
+            {{ form.as_p }}
+            <button type="submit">Remove Background</button>
+        </div>
+    </form>
+</body>
+</html>
