@@ -8,6 +8,7 @@ django = "*"
 rembg = "*"
 pillow = "*"
 onnxruntime = "*"
+djangorestframework = "*"
 
 [dev-packages]
 
